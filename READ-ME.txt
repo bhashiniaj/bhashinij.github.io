@@ -1,9 +1,13 @@
-  =>  Template Name    : Startup - Startup Website Template
+Updated portfolio — 2 December 2026
 
-  =>  Template Link    : https://htmlcodex.com/startup-website-template
+Preview
+Open index.html in a browser. The site works as static HTML, with no build step.
 
-  =>  Template License : https://htmlcodex.com/license (or read the LICENSE.txt file)
+Publish
+Extract the ZIP. Upload the CONTENTS of bhashinij.github.io-main to the root of your existing GitHub portfolio repository, retaining the css, img, files, js and lib folders. Replace matching files. Keep your existing GitHub Pages publishing settings.
 
-  =>  Template Author  : HTML Codex
+Update EE406
+The EE406 overview is ee406.html. Weekly entries are ee406-week1.html through ee406-week15.html. Change a week’s Planned status and progress paragraph only after the work is carried out, then add the actual photos or report to img/ or files/ and link them. Update the corresponding overview row too.
 
-  =>  Author Website   : https://htmlcodex.com
+Content notes
+EE405 records and supplied assets have been retained. The original Week 14 and 15 pages had placeholders, so their final records are still pending. EE406 has a proposed 15-week plan and no claimed measured results. Original system calculations are labelled as design assumptions, with a note about the later PCB stage. Original profile, team and external profile links have been retained and need owner verification.
